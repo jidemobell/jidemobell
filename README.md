@@ -15,15 +15,16 @@ Currently building **locket** — a self-hosted control plane for managing fleet
 | **[locket](https://github.com/atensaiadmin/locket)** | Self-hosted control plane / fleet dashboard — health, logs, deploy and restart for fleets of PocketBase instances, in one embedded binary. TypeScript. |
 | **[prodlog](https://github.com/jidemobell/prodlog)** | Keep logs of everything attached to your products in one place. TypeScript, MIT licensed. |
 | **[bauta](https://github.com/atensaiadmin/bauta) / [bautaui](https://github.com/atensaiadmin/bautaui)** | Anonymous discussions for blogs — embeddable widget plus API, split into independent frontend and backend repositories. |
-| **[packetcruiser studio](https://github.com/jidemobell/packetcruisestudio)** | Network devices topology studio. |
-| **[networkdialect](https://github.com/atensaiadmin/networkdialect)** | A deterministic OVS and FRR command interface that runs inside a process. |
+| **[packet cruise studio](https://packetcruise.com)** | Browser bench for network engineering ideas — cable a topology, ping across it, scrub time backwards. VLANs and trunks, routed paths, firewall policy, plus a bench of experiments: preamble budget, the queue cliff, head-of-line blocking, broadcast storms. Vanilla JS, zero dependencies, no build step. |
+| **[network-dialect](https://www.npmjs.com/package/network-dialect)** | Deterministic OVS and FRR command interface that runs in-process — a test double for network automation, with no container, no root and no kernel. On npm, MIT, zero dependencies. |
+
 ---
 
 ### Background
 
 M.Sc. Big Data Analytics & Artificial Intelligence — thesis implemented supercontrastive learning for vision transformers in PyTorch. Interested in reliability, platform engineering and AI infrastructure.
 
-[LinkedIn](https://linkedin.com/in/olajide-olaniyan)
+[Writing](https://dev.to/jidemobell) · [LinkedIn](https://linkedin.com/in/olajide-olaniyan)
 
 <!---
 jidemobell/jidemobell is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
