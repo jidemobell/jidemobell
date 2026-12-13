@@ -16,6 +16,7 @@ Currently building **locket** — a self-hosted control plane for managing fleet
 | **[prodlog](https://github.com/jidemobell/prodlog)** | Keep logs of everything attached to your products in one place. TypeScript, MIT licensed. |
 | **[bauta](https://github.com/atensaiadmin/bauta) / [bautaui](https://github.com/atensaiadmin/bautaui)** | Anonymous discussions for blogs — embeddable widget plus API, split into independent frontend and backend repositories. |
 | **[packetcruiser studio](https://github.com/jidemobell/packetcruisestudio)** | Network devices topology studio. |
+| **[networkdialect](https://github.com/atensaiadmin/networkdialect)** | A deterministic OVS and FRR command interface that runs inside a process. |
 ---
 
 ### Background
