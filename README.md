@@ -27,7 +27,7 @@ Demos and product previews of what I'm building at Atensai. The source code for 
 | Project | What it is | Links |
 |---|---|---|
 | **Matchcraft** | A workspace for professional matchmakers — bringing the day-to-day of running a matchmaking business into one calm, private tool. Private prototype. | [Preview](https://github.com/jidemobell/matchcraft-preview) |
-| **Harmony Companion** | A music-theory and harmony companion for guitarists — type a progression, see what is going on and what you could play instead. | [Preview](https://github.com/jidemobell/harmony-companion-preview) |
+| **Harmony Companion** | A music-theory and harmony companion for guitarists — type a progression, see what is going on and what you could play instead. | [Live](https://harmonycompanion.atensai.com) · [Preview](https://github.com/jidemobell/harmony-companion-preview) |
 | **Locket** | Self-hosted control plane and fleet dashboard for PocketBase instances. | [Source](https://github.com/atensaiadmin/locket) · [Preview](https://github.com/jidemobell/locket-preview) |
 | **Atensai Finance Manager** | A privacy-first personal finance app with an on-device AI weekly briefing — your data stays on your device. | [Preview](https://github.com/jidemobell/atensaifinancemanager-preview) |
 | **prodlog** | A progress log for solo founders — track ideas from inception to execution. | [Preview](https://github.com/jidemobell/prodlogonline-preview) |
