@@ -33,6 +33,7 @@ Demos and product previews of what I'm building at Atensai. The source code for 
 | **prodlog** | A progress log for solo founders — track ideas from inception to execution. | [Preview](https://github.com/jidemobell/prodlogonline-preview) |
 | **PacketCruise Bench** | A native macOS app for running GNS3 network labs — no Qt, no browser tab, no Electron. | [Preview](https://github.com/jidemobell/packetcruise-bench-preview) |
 | **StudyCircle** | Find local Bible study groups and share personal struggles anonymously with genuine community support. | [Preview](https://github.com/jidemobell/biblestudycircle-preview) |
+| **Lemma** | A local-first research workspace — follow a question from idea to evidence to a checked claim: runs, artifacts, stale checks, compare and claims in one desktop app + CLI. | [Live](https://lemma.atensai.com) · [Source](https://github.com/jidemobell/lemma) |
 
 Full index: **[atensai-showcase](https://github.com/jidemobell/atensai-showcase)**.
 
